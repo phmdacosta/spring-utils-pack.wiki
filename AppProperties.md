@@ -1,4 +1,4 @@
-It loads any property file with the name set in instance method parameter.
+It loads any property file with the name set in instance method parameter. **(default name is `application.properties`)**
 
 It also loads any derived file from the name set in instance method parameter, mixing all properties from this files.
 
