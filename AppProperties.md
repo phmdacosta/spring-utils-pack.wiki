@@ -1,4 +1,3 @@
-# AppProperties
 It loads any property file with the name set in instance method parameter.
 
 It also loads any derived file from the name set in instance method parameter, mixing all properties from this files.
