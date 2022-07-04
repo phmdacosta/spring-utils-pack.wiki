@@ -18,5 +18,4 @@ Model class:
 ![model_class](https://user-images.githubusercontent.com/9066474/177217751-e9c01383-faf7-4596-a35a-32b0faa273eb.png)
 
 View class:
-![view_class](https://user-images.githubusercontent.com/9066474/177217776-69611c85-b2e9-474c-8d25-4d7556861bdd.png)
-
+![view_class](https://user-images.githubusercontent.com/9066474/177217873-9df62482-bf34-4e3c-8b10-52602d9d8cef.png)
