@@ -15,7 +15,8 @@ There are also annotations like `@MappingCollection` that helps the mapper to ma
 
 ### Example
 Model class:
-![](https://ibb.co/zH2fSW8)
+![model_class](https://user-images.githubusercontent.com/9066474/177217751-e9c01383-faf7-4596-a35a-32b0faa273eb.png)
 
 View class:
-![](https://ibb.co/P4MFcYk)
+![view_class](https://user-images.githubusercontent.com/9066474/177217776-69611c85-b2e9-474c-8d25-4d7556861bdd.png)
+
