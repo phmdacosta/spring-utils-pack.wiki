@@ -12,3 +12,6 @@ To signal to the mapper that there are annotations to verify, we need to annotat
 
 To map fields with different names, use `@MappingField` annotation.
 There are also annotations like `@MappingCollection` that helps the mapper to map collection fields correctly.
+
+### Example
+Model class:
